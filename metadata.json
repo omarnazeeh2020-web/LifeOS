@@ -1,0 +1,7 @@
+{
+  "name": "LifeOS",
+  "description": "A comprehensive life organization tool featuring daily routines, goal tracking, idea management, content creation with AI assistance, and a fully integrated freelance management system.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
